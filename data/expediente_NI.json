@@ -14,7 +14,8 @@
       "e": "Mi número no corresponde al asociado a mi cuenta microsoft",
       "f": "¿Cómo configurar el Múltiple Factor de Autenticación?",
       "g": "¿Cómo agregar otro metodo de autenticación?",
-      "h": "No puedo validar con el segundo método de Autenticación"
+      "h": "No puedo validar con el segundo método de Autenticación",
+      "i": "Necesito consultar información sobre mi cuenta de correo estudiantil @estudiantec.cr"
     },
     "2": {
       "a": "¿Cuándo me entregan el carné estudiantil?"
@@ -27,7 +28,8 @@
       "e": "Consideraciones al subir la Declaración Jurada para menores",
       "f": "¿Qué anoto si mi titulo no posee el asiento?",
       "g": "¿Qué documentos extra necesito para ingreso por exención?",            
-      "h": "¿Qué documentos extra necesito para ingreso por convenio de articulación?"
+      "h": "¿Qué documentos extra necesito para ingreso por convenio de articulación?",
+      "i": "Donde puedo ver el manual detallado para subir mis documentos de primer ingreso"
     },
     "4": {
       "a": "Contactar área de expedientes"
@@ -38,7 +40,7 @@
       "text": "Hola {username}, en este caso debes hacer solicitud al correo expedientedigital@itcr.ac.cr. Adjunta la cédula vigente por ambos lados."
     },
     "1b": {
-      "text": "Hola {username}, lo que debes hacer es crear una contraseña temporal: [Video explicativo](https://www.youtube.com/watch?v=7txicJVjfMM )"
+      "text": "Hola {username}, lo que debes hacer es crear una contraseña temporal: [Video explicativo](https://www.youtube.com/watch?v=7txicJVjfMM)"
     },
     "1c": {
       "text": "Hola {username}, hacé la solicitud a expedientedigital@itcr.ac.cr y adjuntá documento identificación vigente por ambos lados  "
@@ -57,6 +59,9 @@
     },
     "1h": {
       "text": "Hola {username}, ingresá al siguiente [Manual](https://www.tec.ac.cr/sites/default/files/media/doc/mnl-est-v1-mfa_que_hacer_en_caso_0.pdf) para ver los pasos a seguir"
+    },
+    "1i": {
+      "text": "Hola {username}, El TEC cuenta con un manual de usuario donde encontrarás información sobre tu correo estudiantil [Manual](https://www.tec.ac.cr/sites/default/files/media/doc/manual-de-usuario-correo-estudiantil-2.pdf)"
     },
     "2a": {
       "text": "Hola {username}, cuando consolides tu matrícula se te confeccionará el carné. Por favor estar atento(a) a la notificación a su correo @estudiantec.cr"
@@ -84,6 +89,9 @@
     },
     "3h": {
       "text": "Hola {username}, si has sido admitido(a) por Convenio de Articulación debés subir adicionalmente:\n\na) Certificación de materias aprobadas que presentaste para dicho proceso. Este debe ir en el apartado *“Otros documentos”*\n\nb) Diploma o su equivalente. Este debe ir en el apartado *“Certificados o Títulos”*"
+    },
+    "3i": {
+      "text": "Hola {username}, el Manual de usuario de los documentos de primer ingreso lo podes [ver aquí](https://www.tec.ac.cr/sites/default/files/media/doc/manual-de-usuario-documentos-de-primer-ingreso-1.pdf)"
     },
     "4a": {
       "text": "Hola {username}, Si necesitás contactar al área encargada, podés llamar al 2550-2159 o escribir al correo: expedientedigital@tec.ac.cr"
